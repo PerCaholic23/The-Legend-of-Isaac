@@ -12,7 +12,7 @@ public class Orb {
     int frameCounter = 0;
 
     int respawnTimer = 0; // frames since pickup
-    int respawnDelay = 120; // ~2 seconds at 60 FPS
+    int respawnDelay = 120;
 
     public Orb(GamePanel gp) {
         this.gp = gp;
@@ -62,7 +62,7 @@ public class Orb {
         do {
             col = (int)(Math.random() * gp.maxScreenCol);
             row = (int)(Math.random() * gp.maxScreenRow);
-            // Check if the tile at this position is walkable (no collision)
+            // Check if the tile at this position is walkable
         } while (gp.tileM.tile[gp.tileM.mapTileNum[col][row]].collision);
 
         x = col * gp.tileSize;

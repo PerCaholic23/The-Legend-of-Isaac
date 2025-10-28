@@ -87,7 +87,7 @@ public class GamePanel extends JPanel implements Runnable{
 
     public void spawnEnemies() {
         int minEnemies = 1;
-        int maxEnemies = 3 + stage; // you can adjust this range as you like
+        int maxEnemies = 3 + stage; //maximum enermy per room
         int enemyCount = minEnemies + (int)(Math.random() * (maxEnemies - minEnemies + 1));
         enemies = new Enemy[enemyCount];
 
@@ -219,7 +219,7 @@ public class GamePanel extends JPanel implements Runnable{
                 }
                 if (allDead) {
                     playSE(3);
-                    tileM.doorOpen = true; // <-- open the door
+                    tileM.doorOpen = true; //open the door
                     if(stage == 4){
                         System.out.println("YOU WIN");
                         gameState = winState;

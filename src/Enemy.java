@@ -45,7 +45,7 @@ public class Enemy{
 
     public boolean checkPlayerCollision() {
         int enemySize = gp.tileSize - 2 * hitboxPadding; // smaller than sprite
-        int playerSize = gp.tileSize; // or use player's own hitbox size
+        int playerSize = gp.tileSize;
 
         // Enemy hitbox coordinates
         int ex = x + hitboxPadding;
@@ -70,7 +70,7 @@ public class Enemy{
 
         // animate
         frameCounter++;
-        if (frameCounter > 10) { // change frame every 10 updates (~6 FPS if 60 FPS game)
+        if (frameCounter > 10) { // change frame every 10 updates
             currentFrame++;
             if (currentFrame >= frames.length) currentFrame = 0;
             frameCounter = 0;
